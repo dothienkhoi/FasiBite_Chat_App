@@ -1,0 +1,189 @@
+/* LiveKit Components CSS */
+@import '@livekit/components-styles';
+
+/* Custom styles for video call room */
+.lk-video-conference {
+    background: #1f2937;
+    border-radius: 0;
+}
+
+.lk-control-bar {
+    background: #374151;
+    border-top: 1px solid #4b5563;
+}
+
+.lk-button {
+    background: #4b5563;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    transition: all 0.2s;
+}
+
+.lk-button:hover {
+    background: #6b7280;
+}
+
+.lk-button.lk-button-active {
+    background: #3b82f6;
+}
+
+.lk-button.lk-button-active:hover {
+    background: #2563eb;
+}
+
+.lk-button.lk-button-disabled {
+    background: #374151;
+    color: #9ca3af;
+    cursor: not-allowed;
+}
+
+.lk-focus-indicator {
+    border: 2px solid #3b82f6;
+}
+
+.lk-participant-name {
+    background: rgba(0, 0, 0, 0.7);
+    color: white;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 12px;
+}
+
+.lk-participant-placeholder {
+    background: #374151;
+    color: #9ca3af;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+}
+
+/* Video grid styles */
+.lk-video-conference .lk-focus-layout {
+    background: #1f2937;
+}
+
+.lk-video-conference .lk-grid-layout {
+    background: #1f2937;
+    gap: 8px;
+    padding: 8px;
+}
+
+/* Participant tile styles */
+.lk-participant-tile {
+    border-radius: 8px;
+    overflow: hidden;
+    background: #374151;
+}
+
+.lk-participant-tile video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Audio level indicator */
+.lk-audio-level-indicator {
+    background: #10b981;
+    border-radius: 2px;
+}
+
+/* Connection quality indicator */
+.lk-connection-quality {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    border: 2px solid white;
+}
+
+.lk-connection-quality.excellent {
+    background: #10b981;
+}
+
+.lk-connection-quality.good {
+    background: #f59e0b;
+}
+
+.lk-connection-quality.poor {
+    background: #ef4444;
+}
+
+/* Screen share styles */
+.lk-screen-share-overlay {
+    background: rgba(0, 0, 0, 0.8);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+}
+
+/* Chat panel styles */
+.lk-chat {
+    background: #374151;
+    border-left: 1px solid #4b5563;
+}
+
+.lk-chat-message {
+    background: #4b5563;
+    border-radius: 8px;
+    padding: 8px 12px;
+    margin: 4px 0;
+}
+
+.lk-chat-message-input {
+    background: #4b5563;
+    border: 1px solid #6b7280;
+    border-radius: 8px;
+    color: white;
+    padding: 8px 12px;
+}
+
+.lk-chat-message-input:focus {
+    border-color: #3b82f6;
+    outline: none;
+}
+
+/* Settings panel styles */
+.lk-settings {
+    background: #374151;
+    border-left: 1px solid #4b5563;
+}
+
+.lk-settings-menu {
+    background: #4b5563;
+    border-radius: 8px;
+    padding: 8px;
+}
+
+.lk-settings-menu-item {
+    padding: 8px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.lk-settings-menu-item:hover {
+    background: #6b7280;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .lk-video-conference {
+        height: 100vh;
+    }
+
+    .lk-control-bar {
+        padding: 8px;
+    }
+
+    .lk-button {
+        padding: 8px;
+        min-width: 40px;
+    }
+}
+
